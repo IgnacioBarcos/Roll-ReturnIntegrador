@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1761262270 source:c:\users\agus_\desktop\cosas mias\estudio\facultad\nacho barcos\roll&returnintegrador\funciones.cpp
+	<iostream>
+	<cstdlib>
+	"funciones.h"
+
+1761262320 source:c:\users\agus_\desktop\cosas mias\estudio\facultad\nacho barcos\roll&returnintegrador\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"funciones.h"
+
+1761261935 c:\users\agus_\desktop\cosas mias\estudio\facultad\nacho barcos\roll&returnintegrador\funciones.h
+	<iostream>
+
